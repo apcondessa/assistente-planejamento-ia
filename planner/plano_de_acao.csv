@@ -1,0 +1,11 @@
+Tarefa,Objetivo,Fase,Prioridade,Estimativa (h),Prazo,Status
+Ler o guia oficial do exame e listar os 4 domínios,Passar na certificação Microsoft PL-300 (Power BI),1. Diagnóstico,Alta,2,2026-12-03,Concluída
+Fazer simulado diagnóstico e anotar notas por domínio,Passar na certificação Microsoft PL-300 (Power BI),1. Diagnóstico,Alta,2,2026-12-06,Concluída
+Estudar Power Query: limpeza e transformação,Passar na certificação Microsoft PL-300 (Power BI),2. Preparar dados,Alta,8,2026-12-20,Em andamento
+Praticar modelagem (estrela e relacionamentos) com dataset fictício de vendas,Passar na certificação Microsoft PL-300 (Power BI),3. Modelar dados,Alta,8,2027-01-03,Não iniciada
+Estudar DAX: CALCULATE e inteligência de tempo,Passar na certificação Microsoft PL-300 (Power BI),3. Modelar dados,Alta,10,2027-01-12,Não iniciada
+Montar relatório com 3 páginas e storytelling,Passar na certificação Microsoft PL-300 (Power BI),4. Visualizar e analisar,Média,8,2027-01-22,Não iniciada
+Estudar workspaces e permissões (RLS) no serviço,Passar na certificação Microsoft PL-300 (Power BI),5. Implantar e manter,Média,4,2027-01-29,Não iniciada
+Fazer 2 simulados completos e revisar erros,Passar na certificação Microsoft PL-300 (Power BI),6. Reta final,Alta,6,2027-02-05,Não iniciada
+Agendar o exame,Passar na certificação Microsoft PL-300 (Power BI),6. Reta final,Alta,0.5,2026-12-15,Não iniciada
+Estudar Git e GitHub e publicar o relatório no portfólio,Passar na certificação Microsoft PL-300 (Power BI),4. Visualizar e analisar,Baixa,2,2027-01-26,Em andamento

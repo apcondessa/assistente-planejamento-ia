@@ -1,0 +1,7 @@
+Bloco,Dia,Horário,Duração (h),Tipo,Tarefa
+Revisão de segunda,Segunda,19:30–20:00,0.5,Revisão,Estudar Power Query: limpeza e transformação
+Revisão de quarta,Quarta,19:30–20:00,0.5,Revisão,Estudar Power Query: limpeza e transformação
+Agendar exame na sexta,Sexta,07:00–07:30,0.5,Prática,Agendar o exame
+Estudo profundo de sábado,Sábado,09:00–12:00,3,Estudo profundo,Estudar Power Query: limpeza e transformação
+Estudo profundo de domingo,Domingo,15:00–17:30,2.5,Estudo profundo,Estudar Power Query: limpeza e transformação
+Reserva de domingo,Domingo,17:30–18:30,1,Reserva,
