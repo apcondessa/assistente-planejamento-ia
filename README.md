@@ -118,22 +118,23 @@ Cada habilidade segue a mesma estrutura: **quando usar → entradas → passo a 
 
 ### Passo 1 — Esclarecer o objetivo
 
-**Pedido:** *"Quero tirar a certificação de Power BI para conseguir vaga júnior em dados. Tenho umas 8 horas por semana."*
+**Pedido:** *"Use a habilidade esclarecer-objetivo. Este é um exemplo fictício: o Lucas, assistente administrativo, quer tirar a certificação de Power BI para conseguir vaga júnior em dados. Ele tem umas 8 horas por semana."*
 
 ![Habilidade 1 respondendo](imagens/02-habilidade-esclarecer.png)
 
-A habilidade reconheceu o que já estava claro (Power BI, motivo, 8 h por semana) e fez **3 perguntas numa única mensagem**: qual certificação, quando começa e qual o prazo, e como medir o sucesso. Com as respostas (PL-300, de 01/12 a 09/02, aprovação com nota ≥ 700), devolveu a ficha:
+A habilidade organizou o objetivo direto na ficha da base Objetivos. Como o pedido não trazia data de início nem prazo, ela preencheu esses campos e marcou cada um como **(suposição)**, em vez de apresentá-los como fatos:
 
 | Propriedade | Valor |
 |---|---|
-| Nome | Passar na certificação Microsoft PL-300 (Power BI) |
+| Nome | Certificação Power BI (PL-300) |
 | Categoria | Estudo |
-| Por quê | Comprovar domínio de Power BI para vagas de Analista de Dados Júnior |
-| Métrica de sucesso | Nota ≥ 700 no exame oficial |
-| Data início / Prazo | 01/12/2026 / 09/02/2027 |
-| Horas por semana | 8 (80 h no total) |
+| Por quê | Conseguir uma vaga júnior na área de dados, saindo do trabalho de assistente administrativo |
+| Métrica de sucesso | Ser aprovado na prova PL-300 (nota mínima de 700 de 1000) |
+| Data início | 30/11/2026 *(suposição)* |
+| Prazo | 05/03/2027 *(suposição)* |
+| Horas por semana | 8 h |
 
-E terminou com: *"Posso registrar assim?"*
+Depois de confirmar as datas, o objetivo foi registrado no Planner com início em 01/12/2026 e prazo em 09/02/2027.
 
 ### Passo 2 — Plano de ação
 
