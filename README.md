@@ -2,7 +2,25 @@
 
 Um Planner no Notion e seis habilidades de IA que transformam **qualquer objetivo** (estudo, carreira ou negócio) em plano de ação, rotina semanal, riscos mapeados e acompanhamento.
 
-> Projeto Final da Trilha de Planejamento com IA. Todos os dados deste documento são **fictícios**.
+> **Problema:** a maioria dos objetivos não falha por falta de vontade, e sim por falta de método. O plano para na primeira semana corrida e, quando usamos IA, repetimos os mesmos prompts sem que a resposta converse com a rotina real.
+>
+> **O que fiz:** modelei um Planner com 5 bases relacionadas no Notion (relações, rollups e fórmulas de progresso, risco e aderência) e escrevi 6 habilidades de IA reutilizáveis, que leem as bases, respondem em formato fixo e registram o resultado depois da minha aprovação — no Notion AI e no Claude, via conector do Notion.
+>
+> **Resultado:** o método completo foi testado de ponta a ponta numa demonstração (certificação PL-300 em 10 semanas). Os testes revelaram **4 falhas nas instruções, que corrigi** — por exemplo, o semáforo da revisão dava 🟢 com o plano atrasado ([detalhes](#ajustes-que-fiz-depois-dos-testes)). Hoje uso o assistente no meu próprio plano de carreira em dados.
+
+**Ferramentas:** Notion (bases relacionais, rollups, fórmulas, visualizações) · Notion AI · Claude (Skills + conector do Notion) · engenharia de prompt
+
+> Projeto Final da Trilha de Planejamento com IA. Todos os dados da demonstração são **fictícios**.
+
+## 📋 Sumário
+
+1. [O problema e o diferencial](#1-o-problema-e-o-diferencial)
+2. [Recursos usados e por quê](#2-recursos-usados-e-por-quê)
+3. [Estrutura do Planner](#3-estrutura-do-planner)
+4. [As habilidades](#4-as-habilidades)
+5. [Demonstração: certificação PL-300 em 10 semanas](#5-demonstração-certificação-pl-300-em-10-semanas)
+6. [Como reproduzir](#6-como-reproduzir)
+7. [Autoria](#-autoria)
 
 ---
 
@@ -251,3 +269,10 @@ assistente-planejamento-ia/
 ├── planner/       # CSVs com os dados fictícios do exemplo
 └── imagens/       # prints do Planner e das habilidades
 ```
+
+---
+
+## 👤 Autoria
+
+**Ana Paula Machado Condessa** — Analista de Dados em formação (Pós-Tech em Data Analytics, FIAP)  
+[LinkedIn](https://www.linkedin.com/in/anapaulacondessa/) · [GitHub](https://github.com/apcondessa)
